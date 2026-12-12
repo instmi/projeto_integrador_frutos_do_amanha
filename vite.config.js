@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite'
 
-const repositoryName = process.env.GITHUB_REPOSITORY_NAME?.split('/')[1]
+const repositoryName = process.env.GITHUB_REPOSITORY?.split('/')[1]
 
 // https://vite.dev/config/
 export default defineConfig({
