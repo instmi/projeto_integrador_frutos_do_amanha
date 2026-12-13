@@ -4,17 +4,22 @@ import { resolve } from 'path'
 const repositoryName = process.env.GITHUB_REPOSITORY?.split('/')[1]
 
 // https://vite.dev/config/
+
 export default defineConfig({
   appType: 'mpa',
   base: process.env.GITHUB_ACTIONS && repositoryName ? `/${repositoryName}/` : '/',
-  input: {
-    main: resolve(__dirname, 'index.html'),
-    login: resolve(__dirname, 'src/pages/login.html'),
-    principal: resolve(__dirname, 'src/pages/principal.html'),
-    documentos: resolve(__dirname, 'src/pages/documentos.html'),
-    voluntarios: resolve(__dirname, 'src/pages/voluntarios.html'),
-    meuperfil: resolve(__dirname, 'src/pages/meu-perfil.html'),
-    informacoes: resolve(__dirname, 'src/pages/informacoes.html'),
-    eventos: resolve(__dirname, 'src/pages/eventos.html'),
-  }
+  build: {
+    rollupOptions: {
+      input: {
+        main: resolve(__dirname, 'index.html'),
+        login: resolve(__dirname, './src/pages/login.html'),
+        principal: resolve(__dirname, './src/pages/principal.html'),
+        documentos: resolve(__dirname, './src/pages/documentos.html'),
+        voluntarios: resolve(__dirname, './src/pages/voluntarios.html'),
+        meuperfil: resolve(__dirname, './src/pages/meu-perfil.html'),
+        informacoes: resolve(__dirname, './src/pages/informacoes.html'),
+        eventos: resolve(__dirname, './src/pages/eventos.html'),
+      },
+    },
+  },
 })
