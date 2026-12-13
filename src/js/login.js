@@ -26,8 +26,8 @@ function entraNaConta(e) {
         window.alert("O(s) campo(s) de e-mail e/ou senha não podem ficar vazios")
     }
     
-    if (email=="maria.eduarda@voluntario.ongfda.com.br" && senha==123) {
-        window.location.href = "../pages/index.html"
+    if (email=="maria.trindade@voluntario.ongfda.com.br" && senha==123) {
+        window.location.href = "../pages/principal.html"
     } else {
         window.alert("E-mail e/ou senha errado(s). Redefina sua senha ou faça seu cadastro")
     }
