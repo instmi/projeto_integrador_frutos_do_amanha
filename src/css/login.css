@@ -1,0 +1,285 @@
+body {
+    background-color: #fdf9f0;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+/* Principal */
+#acesso {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    margin-top: 5rem;
+    padding: 0.5rem 0.5rem 5rem 0.5rem;
+}
+
+/* Card */
+#acessoCard {
+    align-self: center;
+    background-color: #ffffff;
+    border: 1px solid #ececec;
+    border-radius: 60px;
+    padding: 2.5rem;
+    width: 40%;
+}
+
+/* Header */
+.acessoTitulo {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.acessoTitulo img {
+    /*border: 10px solid #fdf9f0;*/
+    border-radius: 100px;
+    margin: 1rem 0;
+}
+.acessoTitulo span {
+    color: #163826;
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Navegação */
+.acessoNav {
+    align-items: center;
+    background-color: #f1ede5;
+    border: 1px solid #ececec;
+    border-radius: 80px;
+    display: flex;
+    height: 3.1rem;
+    justify-content: space-between;
+    margin: 2rem 0;
+    padding: 0 5px;
+    width: inherit;
+}
+.acessoNav span {
+    border-radius: 50px;
+    cursor: pointer;
+    padding: 0.7rem;
+    text-align: center;
+    width: 40%;
+}
+.acessoNav-selecionado {
+    background-color: #163826;
+    color: #ffffff;
+}
+
+/* Descrição */
+.acessoDesc {
+    margin: 2rem 0;
+    text-align: center;
+}
+.acessoDesc h2 {
+    font-weight: 500;
+    margin: 0px;
+    padding: 0px;
+}
+.acessoDesc p {
+    color: #535353;
+    font-size: 0.9rem;
+}
+
+/* Formulário */
+.acessoCampo {
+    margin: 2rem 0;
+}
+.acessoLabel {
+    align-items: baseline;
+    display: flex;
+    font-weight: 700;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+.acessoLabel a {
+    color: #163826;
+    font-size: 0.8rem;
+    font-weight: 400;
+    text-decoration: none;
+}
+#campoEmail, #campoSenha {
+    background-color: #f1ede5;
+    border: 0;
+    border-radius: 15px;
+    box-sizing: border-box;
+    font-family: "Inter";
+    padding: 1rem;
+    width: 100%;
+}
+#campoEmail::placeholder, #campoSenha::placeholder {
+    font-family: "Inter";
+}
+/* Checkbox */
+.acessoLembrete { 
+    align-items: baseline;
+    display: flex;
+    margin-bottom: 1rem;
+}
+.acessoLembrete input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    background-color: #163826;
+    border-radius: 2.5px;
+    position: relative;
+    height: 15px;
+    width: 15px;
+}
+.acessoLembrete input[type="checkbox"]:checked {
+    background-color: #fdf9f0;
+    border: 1px solid #ececec;
+}
+.acessoLembrete input[type="checkbox"]:checked::after {
+    border-color: #163826;
+    border-style: solid;
+    border-width: 0 3px 3px 0;
+    content: "";
+    height: 7px;
+    left: 4px;
+    position: absolute;
+    top: 1px;
+    transform: rotate(45deg);
+    width: 4px;
+}
+.acessoLembrete label {
+    color: #535353;
+    font-family: "Inter";
+    font-size: 0.8rem;
+    margin-left: 0.25rem;
+}
+/* Conectar-se */
+.acessoSubmit {
+    margin: 1rem 0;
+    text-align: center;
+}
+.acessoSubmit button {
+    background: #163826;
+    border: 0;
+    border-radius: 50px;
+    color: #ffffff;
+    cursor: pointer;
+    font-family: "Inter";
+    font-size: 1.1rem;
+    font-weight: 500;
+    height: 3rem;
+    margin: 0.5rem 0;
+    position: relative;
+    width: 100%;
+}
+.acessoSubmit button::after {
+    content: " →";
+}
+.acessoSubmit span {
+    color: #535353;
+    font-size: 0.8rem;
+}
+/* Opções de login */
+.acessoContas {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+}
+.acessoContas a {
+    background-color: #f1ede5;
+    border-radius: 50px;
+    color: #000000;
+    font-size: 0.9rem;
+    padding: 1rem;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    width: 40%;
+}
+#acessoGov::before {
+    background-image: url(../../public/logo-gov.png);
+}
+#acessoGoogle::before {
+    background-image: url(../../public/logo-google.png);
+}
+#acessoGov::before, #acessoGoogle::before {
+    content: "";
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 100px;
+    display: inline-block;
+    height: 15px;
+    margin-right: 0.575rem;
+    vertical-align: middle;
+    width: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #f7f3ea;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 2rem;
+
+    @media (min-width: 768px) {
+        align-items: center;
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 0 2rem;
+    }
+}
+.footerTitulo {
+    margin: 1rem 0;
+}
+.footerTitulo h1 {
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+.footerTitulo span {
+    color: #535353;
+    font-size: 0.9rem;
+}
+.footerNav {
+    display: flex;
+    flex-direction: column;
+
+    @media (min-width: 768px) {
+        flex-direction: row;
+    }
+}
+.footerNav a {
+    padding: 0.5rem 0;
+
+    @media (min-width: 768px) {
+        margin-right: 1.5rem;
+    }
+}
+@media (min-width: 1440px) {
+    .footerNav a:not(:last-child)::after {
+        content: " •";
+        margin-left: 1rem;
+    }
+}
+.footerLinksUteis {
+    display: flex;
+    list-style-type: none;
+    margin: 2rem 0;
+    padding: 0;
+}
+.footerLinksUteis li {
+    margin-right: 2rem;
+}
+.footerLinksUteis a {
+    background-color: #fdf9f0;
+    border-radius: 100px;
+    padding: 8px 10px;
+}
+.fas {
+    color: #163826;
+}
+#linkLocalizacao {
+    padding: 8px 12px;
+}
+.footerNav a, .footerLinksUteis a {
+    color: #163826;
+    text-decoration: none;
+}

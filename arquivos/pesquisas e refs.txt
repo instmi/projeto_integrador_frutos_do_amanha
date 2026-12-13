@@ -1,0 +1,14 @@
+Botão checkbox página login
+-- https://www-geeksforgeeks-org.translate.goog/css/how-to-change-the-checked-mark-color-of-a-checkbox-using-css/
+
+Menu Hamburguer
+-- https://codepen.io/AlHakem/pen/pKoEYp
+
+Redirecionar página com JavaScript
+-- Chat Gemini
+--- window.location.href = ""
+
+Disponibilizar arquivo PDF para baixar e para abrir no Navegador
+-- Pesquisa com o Google/Gemini
+--- <a href="../arquivo.pdf" download="">...</a>
+--- <a href="../..." target="_blank" rel="noopener noreferrer">...</a>

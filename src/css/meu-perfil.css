@@ -1,0 +1,39 @@
+/* Meu Perfil */
+#meuPerfil {
+    background-color: #ede9de;
+    padding: 3rem 2.5rem 1rem 2.5rem;
+
+    @media (min-width: 768px) {
+        padding: 5rem;
+        z-index: 100;
+    }
+}
+
+/* Informações pessoais */
+#informacoesPessoais {
+    background-color: #e0e2d1;
+}
+
+/* Informações de voluntariado */
+#informacoesVoluntariado {
+    background-color: #ede9de;
+}
+
+/* Cards */
+.cardG {
+    width: 100%;
+}
+
+.cardGTitle {
+    background-image: url(../../public/fundo-card-g.png);
+    background-position: top center;
+    height: 80px;
+    width: inherit;
+}
+
+.cardGTitle h3 {
+    color: #ffffff;
+    margin: auto ;
+    padding-left: 2rem;
+    padding-top: 30px
+}

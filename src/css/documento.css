@@ -1,0 +1,42 @@
+/* Documentos */
+#documentos {
+    background-color: #ede9de;
+    padding: 3rem 2.5rem 1rem 2.5rem;
+
+    @media (min-width: 768px) {
+        padding: 4rem 5rem;
+    }
+}
+
+/* Regimento interno */
+#regimentoInterno {
+    background-color: #e0e2d1;
+}
+.cardDescRegimentoInterno a {
+    font-weight: 500;
+    text-decoration: none;
+    text-transform: lowercase;
+}
+.cardDescRegimentoInterno a:first-child::before {
+    content: "";
+
+    background-image: url(../../public/icone-pdf.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    height: 100px;
+    margin-right: 3rem;
+    vertical-align: middle;
+    width: 81px;
+}
+
+/* Documentação para Projetos */
+#documentacaoProjetos {
+    background-color: #ede9de;
+}
+
+/* Geral */
+#regimentoInterno, #documentacaoProjetos {
+    padding: 2rem 0;
+}

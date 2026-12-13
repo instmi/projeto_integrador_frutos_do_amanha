@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login/Crie sua conta</title>
+
+    <!-- Fonts -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <script src="https://kit.fontawesome.com/c400bc7036.js" crossorigin="anonymous"></script>
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+    <main id="acesso">
+        <section id="acessoCard">
+            <article class="acessoHeader">
+                <div class="acessoTitulo">
+                    <img src="../../public/logo.png" alt="Ao lado esquerdo, duas crianças sorrindo. Essa parte da imagem tem por cima o texto 'Levando oportunidades para crianças e famílias em situação de vulnerabilidade social!'. Ao lado direito da imagem, uma foto de várias crianças atendidas pela ONG posando com os colaboradores da ONG.">
+                    <span>Portal Comunitário e de Intranet</span>
+                </div>
+                <div class="acessoNav">
+                    <span id="entrar" class="acessoNavOpcao acessoNav-selecionado">Entrar</span>
+                    <span id="criarConta" class="acessoNavOpcao">Criar conta</span>
+                </div>
+                <div class="acessoDesc">
+                    <h2>Acesso à sua conta</h2>
+                    <p>Informe suas credenciais para continuar</p>
+                </div>
+            </article>
+            <form class="acessoForm">
+                <div class="acessoCampo">
+                    <div class="acessoLabel">
+                        <label for="email">E-mail ou CPF</label>
+                    </div>
+                    <input type="email" name="email" id="campoEmail" placeholder="seuemail@exemplo.org ou 000.000.000-00">
+                </div>
+                <div class="acessoCampo">
+                    <div class="acessoLabel">
+                        <label for="senha">Senha</label>
+                        <a href="#">Esqueceu sua senha?</a>
+                    </div>
+                    <input type="password" name="senha" id="campoSenha" placeholder="*********">
+                </div>
+                <div class="acessoLembrete">
+                    <input type="checkbox" name="lembrete" id="acessoLembreteCheck">
+                    <label for="lembrete">Lembrar de mim neste dispositivo</label>
+                </div>
+                <div class="acessoSubmit">
+                    <button type="submit">Entrar na Intranet</button>
+                    <span>ou conecte-se com</span>
+                </div>
+                <div class="acessoContas">
+                    <a href="#" id="acessoGov">Conta Gov.br</a>
+                    <a href="#" id="acessoGoogle">Conta Google</a>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footerTitulo">
+            <h1>ONG Frutos do Amanhã</h1>
+            <span>CNPJ 14.538.126/0001-29 · Espaço Comunitário Solidário</span>
+        </div>
+        <nav class="footerNav">
+            <a href="#">Termos de Voluntariado</a>
+            <a href="#">Políticas de Privacidade</a>
+            <a href="#">Ouvidoria</a>
+        </nav>
+        <ul class="footerLinksUteis">
+            <li><a href="#" id="linkMensagem"><i class="fas">&#xf27a;</i></a></li>
+            <li><a href="#" id="linkEmail"><i class="fas">&#xf0e0;</i></a></li>
+            <li><a href="#" id="linkLocalizacao"><i class="fas">&#xf3c5;</i></a></li>
+        </ul>
+    </footer>
+
+    <script src="../js/login.js"></script>
+</body>
+</html>
