@@ -1,96 +1,4 @@
 <!DOCTYPE html>
-<html lang="pt-br>
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login/Crie sua conta</title>
-
-    <!-- Fonts -->
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cloudflare.com">
-    <script src="https://kit.fontawesome.com/c400bc7036.js" crossorigin="anonymous"></script>
-
-    <!-- CSS Link -->
-    <link rel="stylesheet" href="src/css/login.css">
-</head>
-<body>
-    <main id="acesso">
-        <section id="acessoCard">
-            <article class="acessoHeader">
-                <div class="acessoTitulo">
-                    <img src="../../public/logo.png" alt="Ao lado esquerdo, duas crianças sorrindo. Essa parte da imagem tem por cima o texto 'Levando oportunidades para crianças e famílias em situação de vulnerabilidade social!'. Ao lado direito da imagem, uma foto de várias crianças atendidas pela ONG posando com os colaboradores da ONG.">
-                    <span>Portal Comunitário e de Intranet</span>
-                </div>
-                <div class="acessoNav">
-                    <span id="entrar" class="acessoNavOpcao acessoNav-selecionado">Entrar</span>
-                    <span id="criarConta" class="acessoNavOpcao">Criar conta</span>
-                </div>
-                <div class="acessoDesc">
-                    <h2>Acesso à sua conta</h2>
-                    <p>Informe suas credenciais para continuar</p>
-                </div>
-            </article>
-            <form class="acessoForm">
-                <div class="acessoCampo">
-                    <div class="acessoLabel">
-                        <label for="email">E-mail ou CPF</label>
-                    </div>
-                    <input type="email" name="email" id="campoEmail" placeholder="seuemail@exemplo.org ou 000.000.000-00">
-                </div>
-                <div class="acessoCampo">
-                    <div class="acessoLabel">
-                        <label for="senha">Senha</label>
-                        <a href="#">Esqueceu sua senha?</a>
-                    </div>
-                    <input type="password" name="senha" id="campoSenha" placeholder="*********">
-                </div>
-                <div class="acessoLembrete">
-                    <input type="checkbox" name="lembrete" id="acessoLembreteCheck">
-                    <label for="lembrete">Lembrar de mim neste dispositivo</label>
-                </div>
-                <div class="acessoSubmit">
-                    <button type="submit">Entrar na Intranet</button>
-                    <span>ou conecte-se com</span>
-                </div>
-                <div class="acessoContas">
-                    <a href="#" id="acessoGov">Conta Gov.br</a>
-                    <a href="#" id="acessoGoogle">Conta Google</a>
-                </div>
-            </form>
-        </section>
-    </main>
-    <footer>
-        <div class="footerTitulo">
-            <h1>ONG Frutos do Amanhã</h1>
-            <span>CNPJ 14.538.126/0001-29 · Espaço Comunitário Solidário</span>
-        </div>
-        <nav class="footerNav">
-            <a href="#">Termos de Voluntariado</a>
-            <a href="#">Políticas de Privacidade</a>
-            <a href="#">Ouvidoria</a>
-        </nav>
-        <ul class="footerLinksUteis">
-            <li><a href="#" id="linkMensagem"><i class="fas">&#xf27a;</i></a></li>
-            <li><a href="#" id="linkEmail"><i class="fas">&#xf0e0;</i></a></li>
-            <li><a href="#" id="linkLocalizacao"><i class="fas">&#xf3c5;</i></a></li>
-        </ul>
-    </footer>
-
-    <script src="src/main.js"></script>
-</body>
-</html>
-
-
-
-
-
-
-
-<!DOCTYPE html>
 <html lang="pt-br">
 <head>
 	<meta charset="UTF-8">
@@ -100,14 +8,14 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500&display=swap" rel="stylesheet">
 	<script src="https://kit.fontawesome.com/c400bc7036.js" crossorigin="anonymous"></script>
-	<link rel="stylesheet" href="home.css">
+	<link rel="stylesheet" href="src/style.css">
 </head>
 <body>
 	<header id="topo">
 		<input type="checkbox" id="menuCheck" hidden>
 		<div class="c barra">
 			<a href="#inicio" class="marca">
-				<img src="img/logo.png" alt="Logo da ONG Frutos do Amanhã">
+				<img src="public/logo.png" alt="Logo da ONG Frutos do Amanhã">
 				<span><b>Frutos do Amanhã</b><small>ONG — São Vicente / SP</small></span>
 			</a>
 			<nav>
@@ -116,7 +24,7 @@
 				<a href="#projetos">Projetos</a>
 				<a href="#campanhas">Campanhas</a>
 				<a href="#impacto">Impacto</a>
-				<a href="login.html" class="entrar"><i class="far fa-user"></i> Entrar</a>
+				<a href="src/pages/login.html" class="entrar"><i class="far fa-user"></i> Entrar</a>
 			</nav>
 			<a href="#participe" class="btn verde ajudar"><i class="fas fa-plus"></i> Como ajudar</a>
 			<label for="menuCheck" id="burger" aria-label="Abrir menu"><i class="fas fa-bars"></i></label>
@@ -150,7 +58,7 @@
 					<a href="#" class="btn verdeEscuro">Conheça nossa história <i class="fas fa-caret-right"></i></a>
 				</div>
 				<figure>
-					<img src="img/quem-somos.jpg" alt="Heloisa Morais, fundadora da ONG, sorrindo">
+					<img src="public/quem-somos.jpg" alt="Heloisa Morais, fundadora da ONG, sorrindo">
 					<figcaption class="selo fundadora"><b>Heloisa Morais</b>Fundadora</figcaption>
 					<figcaption class="selo ano"><b>2011</b>São Vicente, SP</figcaption>
 				</figure>
@@ -177,14 +85,14 @@
 				<p class="sub">Cada projeto é uma semente plantada na vida de crianças, adolescentes e famílias da comunidade da Fazendinha.</p>
 				<div class="grid">
 					
-					<article class="card"><img src="img/projeto-1.jpg" alt="Crianças em aula de balé" loading="lazy"><div><i>🩰</i><h3>Balé</h3><p>Aulas de balé que desenvolvem coordenação, disciplina e autoestima.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
-					<article class="card"><img src="img/projeto-2.jpg" alt="Alunos de karatê com medalhas" loading="lazy"><div><i>🥋</i><h3>Karatê</h3><p>Aulas de karatê que ensinam respeito, foco e trabalho em equipe.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
-					<article class="card"><img src="img/projeto-3.jpg" alt="Aula de dança com a comunidade" loading="lazy"><div><i>💃</i><h3>FitDance</h3><p>Aulas de dança e atividade física abertas à comunidade, com muita energia e alegria.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
-					<article class="card"><img src="img/projeto-4.jpg" alt="Crianças em atividade de reforço escolar" loading="lazy"><div><i>📚</i><h3>Reforço e Leitura</h3><p>Apoio escolar e incentivo à leitura para crianças em alfabetização.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
-					<article class="card"><img src="img/projeto-5.jpg" alt="Jovens em aula de informática" loading="lazy"><div><i>🚀</i><h3>Jovem em Ação</h3><p>Capacitação profissional e orientação de carreira para jovens, preparando-os para o mercado de trabalho.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
-					<article class="card"><img src="img/projeto-6.jpg" alt="Oficina de crochê com crianças" loading="lazy"><div><i>🤝</i><h3>Mãos que Transformam</h3><p>Oficinas de artesanato e geração de renda para mães e mulheres da comunidade, promovendo autonomia.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
-					<article class="card"><img src="img/projeto-7.jpg" alt="Grupo de mulheres atendidas pela ONG" loading="lazy"><div><i>🌱</i><h3>Acolher e Semear</h3><p>Apoio psicossocial e assistência social para famílias em situação de vulnerabilidade, com escuta e orientação.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
-					<article class="card"><img src="img/projeto-8.jpg" alt="Distribuição de alimentos em caixas" loading="lazy"><div><i>💛</i><h3>Propagando o Bem</h3><p>Campanhas de solidariedade e mobilização comunitária que ampliam o alcance das ações da ONG.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
+					<article class="card"><img src="public/projeto-1.jpg" alt="Crianças em aula de balé" loading="lazy"><div><i>🩰</i><h3>Balé</h3><p>Aulas de balé que desenvolvem coordenação, disciplina e autoestima.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
+					<article class="card"><img src="public/projeto-2.jpg" alt="Alunos de karatê com medalhas" loading="lazy"><div><i>🥋</i><h3>Karatê</h3><p>Aulas de karatê que ensinam respeito, foco e trabalho em equipe.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
+					<article class="card"><img src="public/projeto-3.jpg" alt="Aula de dança com a comunidade" loading="lazy"><div><i>💃</i><h3>FitDance</h3><p>Aulas de dança e atividade física abertas à comunidade, com muita energia e alegria.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
+					<article class="card"><img src="public/projeto-4.jpg" alt="Crianças em atividade de reforço escolar" loading="lazy"><div><i>📚</i><h3>Reforço e Leitura</h3><p>Apoio escolar e incentivo à leitura para crianças em alfabetização.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
+					<article class="card"><img src="public/projeto-5.jpg" alt="Jovens em aula de informática" loading="lazy"><div><i>🚀</i><h3>Jovem em Ação</h3><p>Capacitação profissional e orientação de carreira para jovens, preparando-os para o mercado de trabalho.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
+					<article class="card"><img src="public/projeto-6.jpg" alt="Oficina de crochê com crianças" loading="lazy"><div><i>🤝</i><h3>Mãos que Transformam</h3><p>Oficinas de artesanato e geração de renda para mães e mulheres da comunidade, promovendo autonomia.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
+					<article class="card"><img src="public/projeto-7.jpg" alt="Grupo de mulheres atendidas pela ONG" loading="lazy"><div><i>🌱</i><h3>Acolher e Semear</h3><p>Apoio psicossocial e assistência social para famílias em situação de vulnerabilidade, com escuta e orientação.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
+					<article class="card"><img src="public/projeto-8.jpg" alt="Distribuição de alimentos em caixas" loading="lazy"><div><i>💛</i><h3>Propagando o Bem</h3><p>Campanhas de solidariedade e mobilização comunitária que ampliam o alcance das ações da ONG.</p><a href="#">Saiba mais <i class="fas fa-arrow-right"></i></a></div></article>
 				</div>
 			</div>
 		</section>
@@ -249,7 +157,7 @@
 	<footer>
 		<div class="c grid" style="--n:3">
 			<div>
-				<div class="marca"><img src="img/logo.png" alt="Logo da ONG"><span><b>ONG Frutos do Amanhã</b><small>São Vicente / SP — Desde 2011</small></span></div>
+				<div class="marca"><img src="public/logo.png" alt="Logo da ONG"><span><b>ONG Frutos do Amanhã</b><small>São Vicente / SP — Desde 2011</small></span></div>
 				<p>Transformando vidas por meio da educação, cultura, esporte e assistência social há 15 anos na comunidade da Fazendinha.</p>
 				<div class="sociais"><a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a><a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a><a href="https://wa.me/5513988585602" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div>
 			</div>
