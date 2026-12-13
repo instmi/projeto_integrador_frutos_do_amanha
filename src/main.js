@@ -27,7 +27,7 @@ function entraNaConta(e) {
     }
     
     if (email=="maria.trindade@voluntario.ongfda.com.br" && senha==123) {
-        window.location.href = "../pages/principal.html"
+        window.location.href = "src/pages/principal.html"
     } else {
         window.alert("E-mail e/ou senha errado(s). Redefina sua senha ou faça seu cadastro")
     }
