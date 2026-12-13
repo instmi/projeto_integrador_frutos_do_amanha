@@ -15,7 +15,7 @@ function selectionaEntrarConta() {
 }
 
 // Entrar na conta
-form = document.querySelector("form");
+const form = document.querySelector("form");
 form.addEventListener("submit", entraNaConta)
 function entraNaConta(e) {
     e.preventDefault();
@@ -26,6 +26,7 @@ function entraNaConta(e) {
     // Verifica campos vazios
     if (email==0 || senha==0) {
         window.alert("O(s) campo(s) de e-mail e/ou senha não podem ficar vazios")
+        return
     }
     
     if (email=="maria.trindade@voluntario.ongfda.com.br" && senha==123) {
