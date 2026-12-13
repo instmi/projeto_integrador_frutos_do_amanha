@@ -1,0 +1,25 @@
+/* Conteúdo principal */
+#voluntarios {
+    background-color: #EDE9DE;
+}
+
+/* Setor */
+.setorTitulo {
+    padding: 1rem 5rem;
+}
+/* Cards */
+.cardTitle h4 {
+    color: #ffffff;
+}
+.cardTitle span {
+    color: #c9c9c9;
+    font-size: 0.8rem;
+}
+.cardTitle h4, .cardTitle span {
+    margin: auto ;
+    padding-left: 2rem;
+    padding-top: 45px
+}
+.cardDesc {
+    font-size: 0.9rem;
+}
