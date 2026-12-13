@@ -1,8 +1,10 @@
 // Entrar & Criar conta
-entrarConta = document.querySelector('#entrar');
-criarConta = document.querySelector('#criarConta');
+const entrarConta = document.querySelector('#entrar');
+const criarConta = document.querySelector('#criarConta');
+
 criarConta.addEventListener("click", selecionaCriarConta);
 entrarConta.addEventListener("click", selectionaEntrarConta);
+
 function selecionaCriarConta() {
     entrarConta.classList.remove("acessoNav-selecionado");
     criarConta.classList.add("acessoNav-selecionado");
