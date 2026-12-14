@@ -11,6 +11,11 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
+        extranet: resolve(__dirname, './src/pages/extranet.html'),
+        extranet_doadores: resolve(__dirname, './src/pages/extranet-doadores.html'),
+        extranet_voluntarios: resolve(__dirname, './src/pages/extranet-voluntarios.html'),
+        extranet_agenda: resolve(__dirname, './src/pages/extranet-agenda.html'),
+        extranet_login: resolve(__dirname, './src/pages/extranet-login.html'),
         main: resolve(__dirname, 'index.html'),
         login: resolve(__dirname, './src/pages/login.html'),
         principal: resolve(__dirname, './src/pages/principal.html'),
