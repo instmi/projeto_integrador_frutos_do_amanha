@@ -1,0 +1,94 @@
+/* PARTE 3 — Acabamento visual: carregar depois de style.css */
+:root {
+    --focus-ring: #86b96a;
+}
+
+.logo img {
+    width: 53px;
+    height: 53px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 4px;
+}
+
+.logo {
+    gap: 11px;
+}
+
+.logo-text h2 {
+    letter-spacing: -.025em;
+}
+
+.logo-text span {
+    letter-spacing: .075em;
+}
+
+nav a,
+.card,
+.campanha button,
+.help-button,
+.agenda a,
+.titulo a {
+    transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease, color .2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(22, 62, 44, .08);
+}
+
+.campanha button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 16px rgba(0, 0, 0, .12);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 3px;
+}
+
+.icone-card i {
+    font-size: 17px;
+}
+
+.icone i {
+    font-size: 16px;
+}
+
+.barra {
+    overflow: hidden;
+}
+
+.preenchimento {
+    width: 73.6%;
+}
+
+@media(max-width: 800px) {
+    .logo img {
+        width: 49px;
+        height: 49px;
+    }
+}
+
+@media(max-width: 600px) {
+    .logo img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+}

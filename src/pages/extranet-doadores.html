@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cadastre-se para apoiar os projetos sociais da ONG Frutos do Amanhã.">
+  <title>Seja Doador ou Apoiador | Frutos do Amanhã</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/extranet-doadores.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="extranet.html">
+        <img src="/logo.png" alt="Logotipo ONG Frutos do Amanhã">
+        <span class="brand-copy">
+          <strong>Frutos do Amanhã</strong>
+          <small>EXTRANET DA COMUNIDADE</small>
+        </span>
+      </a>
+
+      <nav class="navigation" aria-label="Navegação principal">
+        <a href="extranet.html">Tela inicial</a>
+        <a href="extranet-voluntarios.html">Seja voluntário</a>
+        <a href="extranet-doadores.html" class="selected" aria-current="page">
+          Seja doador/apoiador
+        </a>
+        <a href="extranet-agenda.html">Agenda de eventos</a>
+      </nav>
+
+      <div class="profile">
+        <span class="avatar">M</span>
+        <span class="profile-copy">
+          <strong>Maria</strong>
+          <small>Ver perfil</small>
+        </span>
+        <a class="logout" href="extranet-login.html">Sair</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="main-content">
+
+    <section class="intro">
+      <span class="eyebrow">FAÇA A DIFERENÇA</span>
+      <h1>Torne-se Doador ou Apoiador</h1>
+      <p>
+        Sua contribuição sustenta os projetos sociais,
+        culturais e educacionais da ONG Frutos do Amanhã.
+        Escolha como deseja apoiar.
+      </p>
+    </section>
+
+    <!-- TIPOS DE DOAÇÃO -->
+    <section class="donation-grid">
+
+      <article class="donation-card">
+        <h3>🌾 Doação de alimentos</h3>
+        <p>
+          Cestas básicas, produtos não perecíveis e gêneros
+          alimentícios para famílias em situação de vulnerabilidade.
+        </p>
+      </article>
+
+      <article class="donation-card">
+        <h3>📚 Material educacional</h3>
+        <p>
+          Livros, cadernos, mochilas e materiais pedagógicos
+          para crianças e jovens atendidos.
+        </p>
+      </article>
+
+      <article class="donation-card">
+        <h3>👕 Roupas e calçados</h3>
+        <p>
+          Peças em bom estado para adultos e crianças
+          de todas as idades.
+        </p>
+      </article>
+
+      <article class="donation-card">
+        <h3>💚 Apoio financeiro</h3>
+        <p>
+          Contribuição mensal ou pontual via PIX, boleto
+          ou cartão de crédito para manter nossos projetos.
+        </p>
+      </article>
+
+    </section>
+
+    <!-- FORMULÁRIO -->
+    <section class="supporter-panel">
+      <h2>Cadastro de apoiador</h2>
+
+      <form id="supporter-form">
+
+        <div class="form-grid">
+
+          <div class="field">
+            <label for="nome">Nome / Razão social</label>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              placeholder="Maria Aparecida Silva"
+              required
+            >
+          </div>
+
+          <div class="field">
+            <label for="documento">CPF/CNPJ</label>
+            <input
+              type="text"
+              id="documento"
+              name="documento"
+              placeholder="000.000.000-00"
+              required
+            >
+          </div>
+
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="contato@empresa.com"
+              required
+            >
+          </div>
+
+          <div class="field">
+            <label for="telefone">Telefone</label>
+            <input
+              type="tel"
+              id="telefone"
+              name="telefone"
+              placeholder="(11) 99999-9999"
+              required
+            >
+          </div>
+
+          <div class="field full-width">
+            <label for="contribuicao">Tipo de contribuição</label>
+            <select id="contribuicao" name="contribuicao" required>
+              <option value="" selected disabled>Selecione</option>
+              <option value="alimentos">Doação de alimentos</option>
+              <option value="educacional">Material educacional</option>
+              <option value="roupas">Roupas e calçados</option>
+              <option value="financeiro">Apoio financeiro</option>
+            </select>
+          </div>
+
+          <div class="field full-width">
+            <label for="mensagem">Mensagem (opcional)</label>
+            <textarea
+              id="mensagem"
+              name="mensagem"
+              rows="3"
+              placeholder="Detalhes sobre sua doação ou interesse em parceria..."
+            ></textarea>
+          </div>
+
+        </div>
+
+        <!-- INFORMAÇÕES DO PIX -->
+        <div class="pix-box">
+          <div class="pix-icon">🔑</div>
+          <div>
+            <strong>Chave PIX</strong>
+            <p>CNPJ: 14.538.126/0001-29</p>
+            <small>ONG Frutos do Amanhã — Projetos Sociais</small>
+          </div>
+        </div>
+
+        <button type="submit" class="submit-button">
+          Quero ser apoiador
+        </button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-brand">
+        <span class="footer-avatar">FA</span>
+        <p>
+          <strong>ONG Frutos do Amanhã</strong>
+          · CNPJ 14.538.126/0001-29
+        </p>
+      </div>
+
+      <div class="footer-social">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">YouTube</a>
+        <a href="#">LinkedIn</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <button class="help-button" type="button" aria-label="Ajuda">
+    ?
+  </button>
+
+<script type="module" src="../js/extranet-comum.js"></script>
+</body>
+</html>

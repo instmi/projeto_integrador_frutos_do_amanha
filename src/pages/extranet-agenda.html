@@ -1,0 +1,516 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Agenda de Eventos | Frutos do Amanhã</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lora:wght@500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/extranet-agenda.css">
+
+    <!-- JavaScript -->
+    <script type="module" src="../js/extranet-agenda.js"></script>
+</head>
+
+<body>
+
+    <!-- ================= CABEÇALHO ================= -->
+
+    <header class="site-header">
+        <div class="header-inner">
+
+            <a class="brand" href="extranet.html">
+                <img src="/logo.png"
+                     alt="Logo ONG Frutos do Amanhã">
+
+                <span>
+                    <strong>Frutos do Amanhã</strong>
+                    <small>EXTRANET DA COMUNIDADE</small>
+                </span>
+            </a>
+
+            <nav class="navigation" aria-label="Menu principal">
+                <a href="extranet.html">Tela inicial</a>
+                <a href="extranet-voluntarios.html">Seja voluntário</a>
+                <a href="extranet-doadores.html">Seja doador/apoiador</a>
+                <a href="extranet-agenda.html"
+                   class="selected"
+                   aria-current="page">
+                    Agenda de eventos
+                </a>
+            </nav>
+
+            <div class="profile">
+                <span class="avatar">M</span>
+
+                <span>
+                    <strong>Maria</strong>
+                    <small>Ver perfil</small>
+                </span>
+
+                <a href="extranet-login.html" class="logout">Sair</a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- ================= CONTEÚDO ================= -->
+
+    <main class="page-container">
+
+        <!-- Título da página -->
+        <div class="page-heading">
+
+            <div>
+                <h1>Agenda de Eventos e Encontros</h1>
+
+                <p>
+                    Acompanhe e participe das iniciativas,
+                    mutirões, oficinas e ações sociais
+                    planejadas pela Frutos do Amanhã
+                    para regenerar nossos territórios.
+                </p>
+            </div>
+
+            <!-- Alternância de visualização -->
+            <div class="view-switch"
+                 role="group"
+                 aria-label="Visualização">
+
+                <button
+                    class="view-btn active"
+                    data-view="month"
+                    type="button">
+                    ▦ &nbsp; Visão Mensal
+                </button>
+
+                <button
+                    class="view-btn"
+                    data-view="list"
+                    type="button">
+                    ☷ &nbsp; Visão Lista / Anual
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="layout">
+
+            <!-- ================= COLUNA PRINCIPAL ================= -->
+
+            <div class="main-column">
+
+                <!-- Calendário -->
+                <section class="panel calendar-panel"
+                         aria-label="Calendário de eventos">
+
+                    <div class="calendar-top">
+
+                        <div class="month-navigation">
+
+                            <h2 id="month-title">
+                                Setembro 2026
+                            </h2>
+
+                            <div class="nav-pill">
+
+                                <button
+                                    id="prev-month"
+                                    type="button"
+                                    aria-label="Mês anterior">
+                                    ‹
+                                </button>
+
+                                <button
+                                    id="next-month"
+                                    type="button"
+                                    aria-label="Próximo mês">
+                                    ›
+                                </button>
+
+                            </div>
+
+                            <button
+                                class="today-btn"
+                                id="today-btn"
+                                type="button">
+                                Hoje
+                            </button>
+
+                        </div>
+
+                        <!-- Legenda -->
+                        <div class="legend">
+
+                            <span>
+                                <i class="dot mutirao"></i>
+                                Mutirões
+                            </span>
+
+                            <span>
+                                <i class="dot oficina"></i>
+                                Oficinas
+                            </span>
+
+                            <span>
+                                <i class="dot convivencia"></i>
+                                Convivência
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Visualização mensal -->
+                    <div id="month-view">
+
+                        <div class="weekdays">
+                            <span>DOM</span>
+                            <span>SEG</span>
+                            <span>TER</span>
+                            <span>QUA</span>
+                            <span>QUI</span>
+                            <span>SEX</span>
+                            <span>SÁB</span>
+                        </div>
+
+                        <!-- Dias criados pelo JavaScript -->
+                        <div
+                            id="calendar-grid"
+                            class="calendar-grid">
+                        </div>
+
+                    </div>
+
+                    <!-- Visualização em lista -->
+                    <div
+                        id="list-view"
+                        class="list-view"
+                        hidden>
+                    </div>
+
+                    <!-- Rodapé do calendário -->
+                    <div class="calendar-footer">
+
+                        <span>
+                            ⓘ &nbsp; Horário Oficial de Brasília (GMT-3)
+                        </span>
+
+                        <strong>
+                            Clique em qualquer evento para carregar
+                            detalhes no painel lateral.
+                        </strong>
+
+                    </div>
+
+                </section>
+
+                <!-- ================= PRÓXIMOS ENCONTROS ================= -->
+
+                <section class="panel encounters">
+
+                    <div class="section-head">
+
+                        <div>
+                            <h2>Próximos Encontros Confirmados</h2>
+
+                            <p>
+                                Inscrições abertas para voluntários
+                                e participantes da comunidade.
+                            </p>
+                        </div>
+
+                        <span class="update-badge">
+                            Atualizado hoje
+                        </span>
+
+                    </div>
+
+                    <!-- Eventos carregados pelo JavaScript -->
+                    <div id="encounters-list"></div>
+
+                </section>
+
+            </div>
+
+            <!-- ================= COLUNA LATERAL ================= -->
+
+            <aside class="side-column">
+
+                <!-- Evento em destaque -->
+                <section class="feature-card" id="feature-card">
+
+                    <div class="feature-top">
+
+                        <span class="feature-label">
+                            PRÓXIMO DESTAQUE
+                        </span>
+
+                        <span id="feature-countdown">
+                            ⌛ Em breve
+                        </span>
+
+                    </div>
+
+                    <h2 id="feature-title">
+                        Mutirão da Horta Comunitária
+                    </h2>
+
+                    <p id="feature-description">
+                        Plantio de mudas agroecológicas,
+                        estruturação de leitos elevados
+                        e troca de conhecimentos com
+                        moradores da comunidade Ipê.
+                    </p>
+
+                    <!-- Detalhes do evento -->
+                    <div class="feature-details">
+
+                        <p>
+                            ▦ &nbsp;
+
+                            <strong id="feature-date">
+                                Domingo, 27 de Setembro
+                            </strong>
+
+                            <small id="feature-time">
+                                08h00 às 12h00
+                            </small>
+                        </p>
+
+                        <p>
+                            ♧ &nbsp;
+
+                            <span id="feature-place">
+                                Praça do Ipê · R. das Acácias, 140
+                            </span>
+                        </p>
+
+                        <p>
+                            ♧ &nbsp;
+
+                            <span id="feature-note">
+                                Recomendamos levar garrafa
+                                d'água e chapéu ou boné.
+                            </span>
+                        </p>
+
+                    </div>
+
+                    <!-- Controle de vagas -->
+                    <div class="capacity">
+
+                        <div>
+                            <span>Vagas preenchidas</span>
+
+                            <strong id="capacity-text">
+                                22 de 30 voluntários
+                            </strong>
+                        </div>
+
+                        <div class="progress-track">
+                            <div id="progress-bar"></div>
+                        </div>
+
+                    </div>
+
+                    <!-- Botões -->
+                    <button
+                        class="primary-action"
+                        id="register-btn"
+                        type="button">
+
+                        ♧ &nbsp; Confirmar Presença / Inscrever-se →
+                    </button>
+
+                    <button
+                        class="secondary-action"
+                        id="calendar-export"
+                        type="button">
+
+                        ▦ &nbsp; Adicionar à agenda (.ics)
+                    </button>
+
+                </section>
+
+                <!-- ================= COMPROMISSO 2026 ================= -->
+
+                <section class="panel commitment">
+
+                    <div class="aside-head">
+
+                        <h2>Compromisso 2026</h2>
+
+                        <span>♣</span>
+
+                    </div>
+
+                    <div class="stats">
+
+                        <div>
+                            <strong>14</strong>
+
+                            <span>
+                                Ações sociais realizadas neste ano
+                            </span>
+                        </div>
+
+                        <div>
+                            <strong>+450</strong>
+
+                            <span>
+                                Voluntários e apoiadores ativos
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <!-- Proposta de atividade -->
+                    <div class="suggestion">
+
+                        <strong>
+                            ♧ &nbsp; Quer propor uma atividade?
+                        </strong>
+
+                        <p>
+                            Se você possui ideias de oficinas
+                            ou mutirões para o seu bairro,
+                            nossa equipe auxilia com insumos
+                            e infraestrutura.
+                        </p>
+
+                        <a href="mailto:contato@frutosdoamanha.org?subject=Proposta%20de%20atividade">
+                            Enviar proposta de encontro →
+                        </a>
+
+                    </div>
+
+                </section>
+
+                <!-- ================= APOIO AO VOLUNTÁRIO ================= -->
+
+                <section class="support-box">
+
+                    <h3>APOIO AO VOLUNTÁRIO</h3>
+
+                    <details>
+                        <summary>
+                            Como funcionam as horas complementares?
+                        </summary>
+
+                        <p>
+                            Consulte a equipe da ONG para confirmar
+                            a emissão de declarações e os critérios
+                            da sua instituição de ensino.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            Normas de segurança e convivência
+                        </summary>
+
+                        <p>
+                            Respeite as orientações dos organizadores
+                            e utilize os equipamentos indicados
+                            para cada atividade.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            Central de doações de ferramentas e mudas
+                        </summary>
+
+                        <p>
+                            Entre em contato com a ONG para combinar
+                            a entrega de materiais.
+                        </p>
+                    </details>
+
+                </section>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- ================= RODAPÉ ================= -->
+
+    <footer class="site-footer">
+
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+
+                <span class="footer-avatar">FA</span>
+
+                <span>
+                    <strong>ONG Frutos do Amanhã</strong>
+                    · CNPJ 14.538.126/0001-29
+                </span>
+
+            </div>
+
+            <div class="footer-social">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">YouTube</a>
+                <a href="#">LinkedIn</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- Botão de ajuda -->
+    <button
+        class="help-button"
+        type="button"
+        aria-label="Ajuda"
+        title="Ajuda"
+        onclick="alert('Entre em contato com a equipe da ONG para receber ajuda.')">
+        ?
+    </button>
+
+    <!-- Janela de inscrição demonstrativa -->
+    <dialog id="signup-dialog">
+
+        <form method="dialog">
+
+            <h2>Participação no evento</h2>
+
+            <p id="dialog-description"></p>
+
+            <p>
+                Esta é uma demonstração.
+                A confirmação real de presença será
+                disponibilizada após a integração
+                com o sistema da ONG.
+            </p>
+
+            <button
+                class="primary-action"
+                value="close">
+                Entendi
+            </button>
+
+        </form>
+
+    </dialog>
+
+<script type="module" src="../js/extranet-comum.js"></script>
+</body>
+</html>

@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Seja Voluntário | Frutos do Amanhã</title>
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lora:wght@500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS da página -->
+    <link rel="stylesheet" href="../css/extranet-voluntarios.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="site-header">
+
+        <div class="header-inner">
+
+            <!-- Logo -->
+            <a href="extranet.html" class="brand">
+
+                <img src="/logo.png"
+                     alt="Logo ONG Frutos do Amanhã">
+
+                <div class="brand-copy">
+                    <strong>Frutos do Amanhã</strong>
+                    <small>EXTRANET DA COMUNIDADE</small>
+                </div>
+
+            </a>
+
+            <!-- Menu -->
+            <nav class="navigation">
+
+                <a href="extranet.html">
+                    Tela inicial
+                </a>
+
+                <a href="extranet-voluntarios.html"
+                   class="selected"
+                   aria-current="page">
+                    Seja voluntário
+                </a>
+
+                <a href="extranet-doadores.html">
+                    Seja doador/apoiador
+                </a>
+
+                <a href="extranet-agenda.html">
+                    Agenda de eventos
+                </a>
+
+            </nav>
+
+            <!-- Perfil -->
+            <div class="profile">
+
+                <span class="avatar">M</span>
+
+                <div class="profile-copy">
+                    <strong>Maria</strong>
+                    <small>Ver perfil</small>
+                </div>
+
+                <a href="extranet-login.html" class="logout">
+                    Sair
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ================= CONTEÚDO ================= -->
+
+    <main class="main-content">
+
+        <!-- Introdução -->
+        <section class="intro">
+
+            <span class="eyebrow">
+                JUNTE-SE À NOSSA EQUIPE
+            </span>
+
+            <h1>Seja Voluntário(a)</h1>
+
+            <p>
+                Nossos voluntários são o coração da ONG
+                Frutos do Amanhã. Preencha o formulário
+                abaixo e entraremos em contato para
+                apresentar as oportunidades disponíveis.
+            </p>
+
+        </section>
+
+        <!-- ================= FORMULÁRIO ================= -->
+
+        <section class="volunteer-panel">
+
+            <form id="volunteer-form">
+
+                <div class="form-grid">
+
+                    <!-- Nome -->
+                    <div class="field">
+
+                        <label for="nome">
+                            Nome completo
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nome"
+                            name="nome"
+                            placeholder="Maria Aparecida Silva"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- E-mail -->
+                    <div class="field">
+
+                        <label for="email">
+                            E-mail
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="maria@email.com"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- Telefone -->
+                    <div class="field">
+
+                        <label for="telefone">
+                            Telefone / WhatsApp
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="telefone"
+                            name="telefone"
+                            placeholder="(11) 99999-9999"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- Cidade -->
+                    <div class="field">
+
+                        <label for="cidade">
+                            Cidade / Bairro
+                        </label>
+
+                        <input
+                            type="text"
+                            id="cidade"
+                            name="cidade"
+                            placeholder="São Paulo — Jardim América"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- Área de interesse -->
+                    <div class="field full-width">
+
+                        <label for="area">
+                            Área de interesse
+                        </label>
+
+                        <select
+                            id="area"
+                            name="area"
+                            required
+                        >
+
+                            <option value="" selected disabled>
+                                Selecione uma área
+                            </option>
+
+                            <option value="educacao">
+                                Educação e reforço escolar
+                            </option>
+
+                            <option value="alimentacao">
+                                Distribuição de alimentos
+                            </option>
+
+                            <option value="eventos">
+                                Organização de eventos
+                            </option>
+
+                            <option value="tecnologia">
+                                Informática e tecnologia
+                            </option>
+
+                            <option value="administrativo">
+                                Apoio administrativo
+                            </option>
+
+                            <option value="outros">
+                                Outras atividades
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Disponibilidade -->
+                    <div class="field full-width">
+
+                        <label>
+                            Disponibilidade
+                        </label>
+
+                        <div class="availability-grid">
+
+                            <label class="availability-option">
+                                <input type="checkbox"
+                                       name="disponibilidade"
+                                       value="finais-semana">
+                                <span>Finais de semana</span>
+                            </label>
+
+                            <label class="availability-option">
+                                <input type="checkbox"
+                                       name="disponibilidade"
+                                       value="manha">
+                                <span>Dias úteis - manhã</span>
+                            </label>
+
+                            <label class="availability-option">
+                                <input type="checkbox"
+                                       name="disponibilidade"
+                                       value="tarde">
+                                <span>Dias úteis - tarde</span>
+                            </label>
+
+                            <label class="availability-option">
+                                <input type="checkbox"
+                                       name="disponibilidade"
+                                       value="noite">
+                                <span>Dias úteis - noite</span>
+                            </label>
+
+                            <label class="availability-option">
+                                <input type="checkbox"
+                                       name="disponibilidade"
+                                       value="remoto">
+                                <span>Remotamente</span>
+                            </label>
+
+                            <label class="availability-option">
+                                <input type="checkbox"
+                                       name="disponibilidade"
+                                       value="flexivel">
+                                <span>Flexível</span>
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Motivação -->
+                    <div class="field full-width">
+
+                        <label for="motivacao">
+                            Por que deseja ser voluntário(a)?
+                        </label>
+
+                        <textarea
+                            id="motivacao"
+                            name="motivacao"
+                            rows="5"
+                            placeholder="Conte um pouco sobre sua motivação..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+                </div>
+
+                <!-- Botão -->
+                <button type="submit"
+                        class="submit-button">
+
+                    Enviar inscrição
+
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+
+                <span class="footer-avatar">
+                    FA
+                </span>
+
+                <p>
+                    <strong>ONG Frutos do Amanhã</strong>
+                    · CNPJ 14.538.126/0001-29
+                </p>
+
+            </div>
+
+            <div class="footer-social">
+
+                <a href="#">Instagram</a>
+
+                <a href="#">Facebook</a>
+
+                <a href="#">YouTube</a>
+
+                <a href="#">LinkedIn</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- Botão de ajuda -->
+    <button
+        class="help-button"
+        type="button"
+        aria-label="Ajuda">
+        ?
+    </button>
+
+<script type="module" src="../js/extranet-comum.js"></script>
+</body>
+</html>

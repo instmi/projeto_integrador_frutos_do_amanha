@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acesso | Frutos do Amanhã</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lora:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="../css/extranet-login.css">
+<script type="module" src="../js/extranet-login.js"></script>
+</head>
+<body>
+<main class="login-main">
+<section class="login-card" aria-labelledby="form-title">
+<div class="brand"><div class="logo"><img src="/logo.png" alt="ONG Frutos do Amanhã"></div><p>PORTAL COMUNITÁRIO &amp; EXTRANET</p></div>
+<div class="tabs" role="group" aria-label="Tipo de acesso"><button type="button" class="active" id="login-tab" aria-pressed="true">Entrar</button><button type="button" id="signup-tab" aria-pressed="false">Criar conta</button></div>
+<div class="intro"><h1 id="form-title">Acesso à sua conta</h1><p id="form-subtitle">Informe suas credenciais comunitárias para continuar.</p></div>
+<form id="access-form">
+<div class="field" id="name-field" hidden><label for="name">Nome completo</label><div class="input-wrap"><i class="bi bi-person" aria-hidden="true"></i><input id="name" autocomplete="name" placeholder="Seu nome completo" disabled></div></div>
+<div class="field"><label for="identity">E-mail ou CPF</label><div class="input-wrap"><i class="bi bi-envelope" aria-hidden="true"></i><input id="identity" autocomplete="username" placeholder="seuemail@exemplo.org ou 000.000.000-00" required></div></div>
+<div class="field"><div class="label-row"><label for="password">Senha</label><button type="button" class="text-button" id="forgot">Esqueceu a senha?</button></div><div class="input-wrap"><i class="bi bi-lock" aria-hidden="true"></i><input id="password" type="password" autocomplete="current-password" placeholder="••••••••••••" required><button type="button" class="eye" id="toggle-password" aria-label="Mostrar senha" aria-pressed="false"><i class="bi bi-eye" aria-hidden="true"></i></button></div></div>
+<label class="remember" id="remember-field"><input type="checkbox" checked> Lembrar de mim neste dispositivo</label>
+<button class="primary" type="submit" id="submit-button">Entrar na Extranet <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+</form>
+<div class="divider">ou conecte-se com</div>
+<div class="providers"><button type="button" data-provider="Gov.br"><span class="gov">gov</span> Conta Gov.br</button><button type="button" data-provider="Google"><span class="google">G</span> Conta Google</button></div>
+<p id="notice" role="status" hidden></p>
+<a id="demo-link" href="extranet.html" hidden>Abrir tela inicial (demonstração, sem autenticação)</a>
+<p class="portal-links"><a href="../../index.html">Voltar ao site institucional</a> · <a href="login.html">Acesso à intranet</a></p></section>
+</main>
+<footer><div class="footer-brand"><h2>ONG Frutos do Amanhã <span>Impacto Social</span></h2><p>CNPJ 14.538.126/0001-29 · Espaço Comunitário Solidário e Regenerativo</p></div><nav aria-label="Informações"><button data-info="Termos de Voluntariado">Termos de Voluntariado</button><span>•</span><button data-info="Política de Privacidade">Política de Privacidade</button><span>•</span><button data-info="Ouvidoria Cidadã">Ouvidoria Cidadã</button></nav><div class="contacts"><button data-info="Atendimento" aria-label="Atendimento"><i class="bi bi-chat-left-text"></i></button><button data-info="E-mail" aria-label="E-mail"><i class="bi bi-envelope"></i></button><button data-info="Localização" aria-label="Localização"><i class="bi bi-geo-alt"></i></button></div></footer>
+</body></html>
